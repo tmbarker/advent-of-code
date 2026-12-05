@@ -18,7 +18,7 @@ public sealed class PathFinder(Field field)
             
             foreach (var adj in field.GetAdj(state.Pos))
             {
-                if (!ignoreDoors && field.CheckForDoorAt(adj, out var door) && !state.HasKey(char.ToLower(door)))
+                if (!ignoreDoors && field.CheckForDoorAt(adj, out var door) && !state.HasKey(char.ToLowerInvariant(door)))
                 {
                     continue;
                 }

@@ -63,7 +63,7 @@ public static class AocHttpClient
         }
         
         var contents = File.ReadAllText(path: LastRequestFileName);
-        if (string.IsNullOrWhiteSpace(contents) || !DateTime.TryParse(contents, out var lastRequestTime))
+        if (string.IsNullOrWhiteSpace(contents) || !DateTime.TryParse(contents, CultureInfo.InvariantCulture, out var lastRequestTime))
         {
             return DateTime.UnixEpoch;
         }

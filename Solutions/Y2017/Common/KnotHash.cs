@@ -30,7 +30,7 @@ public static class KnotHash
             dense[i] ^= sparse[dense.Length * i + j];
         }
 
-        return Convert.ToHexString(dense).ToLower();
+        return Convert.ToHexStringLower(dense);
     }
     
     public static byte[] TieKnots(byte[] buffer, byte[] lengths, int rounds)

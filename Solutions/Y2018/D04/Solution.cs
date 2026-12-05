@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Text.RegularExpressions;
 using Utilities.Collections;
 using Utilities.Extensions;
@@ -100,7 +101,7 @@ public sealed class Solution : SolutionBase
         var dateTime = DateTime.ParseExact(
             s: match.Groups[1].Value,
             format: DateTimeFormat,
-            provider: null);
+            provider: CultureInfo.InvariantCulture);
 
         return new LogEntry(dateTime, observation);
     }
