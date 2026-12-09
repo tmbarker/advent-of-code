@@ -19,6 +19,7 @@ Puzzle | My Solution | Date | Topic(s) | Difficulty
 :--- | :---: | :---: | :--- | :---
 [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [Solution](https://github.com/tmbarker/advent-of-code/blob/main/Solutions/Y2026/D02/Solution.cs) | 2026-02 | String Parsing | :yellow_circle: Medium
 [Foggy Forest](https://adventofcode.com/2026/day/3) | [Solution](https://github.com/tmbarker/advent-of-code/blob/main/Solutions/Y2026/D03/Solution.cs) | 2026-03 | Vectors | :yellow_circle: Medium
+[Peaceful Parlor](https://adventofcode.com/2026/day/9) | [Solution](https://github.com/tmbarker/advent-of-code/blob/main/Solutions/Y2026/D09/Solution.cs) | 2026-09 | Vectors | :yellow_circle: Medium
 
 ### 2025
 Puzzle | My Solution | Date | Topic(s) | Difficulty
